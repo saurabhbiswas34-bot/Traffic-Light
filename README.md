@@ -4,9 +4,7 @@ A React app that simulates a pedestrian-style traffic light cycle.
 
 ## UI Screenshot
 
-> Save your app screenshot as `ui-screenshot.png` in the project root to display it below.
-
-![Pedestrian Traffic Light UI](./ui-screenshot.png)
+![Pedestrian Traffic Light UI](./ui-screenshot-v2.png)
 
 ## Problem Statement
 
